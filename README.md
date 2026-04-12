@@ -22,7 +22,7 @@
 
 ```bash
 # 1. Clone and install
-git clone <repository-url>
+git clone https://github.com/fiyinfholuwa/orbit_assessment_olasope_fiyinfoluwa.git
 cd transaction-system
 composer install
 

@@ -110,9 +110,9 @@ class AuthController extends Controller
             return response()->json([
                 'status' => true,
                 'message' => 'Login successful',
+                'token' => $token,
                 'data' => [
                     'user' => $user,
-                    'token' => $token,
                     'wallet' => $user->wallet ?? null,
                 ]
             ], 200);
